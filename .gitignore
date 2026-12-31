@@ -1,0 +1,23 @@
+.build/
+.swiftpm/
+dist/
+.DS_Store
+xcuserdata/
+
+# Local environment and signing credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p8
+*.p12
+*.pfx
+*.provisionprofile
+*.mobileprovision
+
+# Only share the project Run action.
+.codex/*
+!.codex/environments/
+.codex/environments/*
+!.codex/environments/environment.toml
