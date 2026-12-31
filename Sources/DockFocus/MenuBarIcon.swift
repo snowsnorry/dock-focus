@@ -6,7 +6,7 @@ enum MenuBarIcon {
     static let needsAccess = make(needsAccess: true)
 
     private static func make(needsAccess: Bool) -> NSImage {
-        let symbol = NSImage(systemSymbolName: "rectangle.on.rectangle", accessibilityDescription: nil)
+        let symbol = NSImage(systemSymbolName: "dock.arrow.up.rectangle", accessibilityDescription: nil)
         let image = NSImage(size: NSSize(width: 22, height: 18), flipped: false) { _ in
             NSGraphicsContext.saveGraphicsState()
             if needsAccess {
@@ -17,7 +17,7 @@ enum MenuBarIcon {
                 clip.windingRule = .evenOdd
                 clip.addClip()
             }
-            symbol?.draw(in: NSRect(x: 0, y: 1.5, width: 20, height: 15))
+            symbol?.draw(in: NSRect(x: 0, y: 1, width: 22, height: 16))
             NSGraphicsContext.restoreGraphicsState()
             if needsAccess {
                 NSColor.black.setFill()

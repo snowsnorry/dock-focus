@@ -28,7 +28,7 @@ identity for a signed local build. The script does not notarize the app.
 
 ## Set up
 
-The menu bar icon always shows two overlapping rectangles. A small exclamation
+The menu bar icon shows an arrow pointing up from the Dock. A small exclamation
 mark means Accessibility access is missing, even when paused or using one display.
 Open the menu to see the current operating status.
 
